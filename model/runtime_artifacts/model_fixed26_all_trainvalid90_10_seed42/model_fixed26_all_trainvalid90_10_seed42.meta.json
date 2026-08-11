@@ -1,0 +1,22 @@
+{
+  "artifact_version": 2,
+  "artifact_profile": "fixed26",
+  "artifact_regime": "all_trainvalid90_10",
+  "seed": 42,
+  "feature_count": 26,
+  "hidden_dims": [64, 32],
+  "prior_sigma": 1.0,
+  "dropout": 0.1,
+  "threshold": 0.5,
+  "mc_samples_eval": 30,
+  "batch_size": 256,
+  "flow_spike_z": 1.5,
+  "has_flow_lm_state": true,
+  "flow_lm_vocab_size": 27973,
+  "flow_lm_total_unigrams": 1604875,
+  "validation_metrics": {
+    "f1": 0.8352098259979529,
+    "roc_auc": 0.9842193889618247,
+    "pr_auc": 0.8862071815648827
+  }
+}

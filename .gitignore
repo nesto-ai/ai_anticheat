@@ -1,0 +1,51 @@
+# Local environments and secrets
+.env*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+.conda/
+.python-version
+
+# Local tooling and OS files
+.claude/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Python caches and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage*
+
+# Training data, experiments, and generated analysis
+data/
+model_test/
+scripts/
+EDA.md
+embedding.py
+sample_embedding.py
+embedded.csv
+embedded.npy
+embedded_chunks/
+embedded_progress.json
+stylometric_eda/*
+!stylometric_eda/eda.py
+!stylometric_eda/eda_discourse.py
+!stylometric_eda/eda_flow_spikes.py
+!stylometric_eda/eda_information_theory.py
+!stylometric_eda/eda_linguistic_depth.py
+
+# Logs and build output
+*.log
+dist/
+build/
+out/
